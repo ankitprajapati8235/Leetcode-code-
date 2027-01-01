@@ -249,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0787-cheapest-flights-within-k-stops](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0965-univalued-binary-tree](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/0965-univalued-binary-tree) |
 | [1254-number-of-closed-islands](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/1254-number-of-closed-islands) |
+| [1325-delete-leaves-with-a-given-value](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/1325-delete-leaves-with-a-given-value) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Doubly-Linked List
@@ -402,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/0226-invert-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0965-univalued-binary-tree](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/0965-univalued-binary-tree) |
+| [1325-delete-leaves-with-a-given-value](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/1325-delete-leaves-with-a-given-value) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Tree
@@ -418,6 +420,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/0226-invert-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0965-univalued-binary-tree](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/0965-univalued-binary-tree) |
+| [1325-delete-leaves-with-a-given-value](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/1325-delete-leaves-with-a-given-value) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Monotonic Stack
 |  |
