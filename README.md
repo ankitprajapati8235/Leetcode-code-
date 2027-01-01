@@ -246,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0965-univalued-binary-tree](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/0965-univalued-binary-tree) |
 | [1254-number-of-closed-islands](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -282,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/0207-course-schedule) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0965-univalued-binary-tree](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/0965-univalued-binary-tree) |
 | [0994-rotting-oranges](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/0994-rotting-oranges) |
 | [1096-brace-expansion-ii](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/1096-brace-expansion-ii) |
 | [1254-number-of-closed-islands](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/1254-number-of-closed-islands) |
@@ -396,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/0145-binary-tree-postorder-traversal) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0965-univalued-binary-tree](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/0965-univalued-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Tree
@@ -410,6 +413,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/0145-binary-tree-postorder-traversal) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0965-univalued-binary-tree](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/0965-univalued-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ankitprajapati8235/Leetcode-code-/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Monotonic Stack
 |  |
